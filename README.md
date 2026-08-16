@@ -114,6 +114,25 @@ Business Insights
 Business Recommendations
 
 
+
+
+
+📚 What I Learned
+
+Through this project, I enhanced my ability to:
+
+Transform and prepare business data using Power Query.
+Create meaningful KPIs and measures using DAX.
+Build interactive Power BI dashboards.
+Analyze sales and order performance across different business segments.
+Identify trends across product categories, city types, shop sizes, and shop types.
+Analyze customer ratings and store performance.
+Convert data analysis into actionable business recommendations.
+
+👩‍💻 Author
+Deepika Srivastava
+
+
 📚 What I Learned
 
 Through this project, I enhanced my ability to:
